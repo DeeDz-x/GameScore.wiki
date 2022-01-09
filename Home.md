@@ -8,18 +8,33 @@ Das Projekt wurde im Rahmen des Moduls Software-Projektmanagement WiSe 21/22 im 
 
 ## Mitglieder:
 
-Demerza, Alexej
-Düfelsiek, Jörn [ausgestiegen]
-Edler, Dennis
-Fricke, Philipp
-Hübner, Nico [ausgestiegen]
-Piper, Jason
-Schwarma, Marcel
-Zubert, Julian
+* Demerza, Alexej
+
+* Düfelsiek, Jörn [ausgestiegen]
+
+* Edler, Dennis
+
+* Fricke, Philipp
+
+* Hübner, Nico [ausgestiegen]
+
+* Piper, Jason
+
+* Schwarma, Marcel
+
+* Zubert, Julian
 
 ## Rollenverteilung:
 <a href="https://www.directupload.net" target="_blank"><img src="https://s20.directupload.net/images/220109/lnr5nf7o.png" title="Kostenlos Bilder und Fotos hochladen"></a>
 
 ## Project-Canvas
 <a href="https://www.directupload.net" target="_blank"><img src="https://s20.directupload.net/images/220109/ae3bxqcz.png" title="Kostenlos Bilder und Fotos hochladen"></a>
+
+## Meilensteine
+* 22.11.21 – User-Stories
+* 28.11.21 – Datenbank und API-Beschreibung fertig, ``Frontend Design und Tabs fertig
+* 29.11.21 – Start der Implementierung
+* 20.12.21 – Ende der Implementierung + Front- & Backend zusammenführen
+* 03.01.22 – Beginn Testphase für alle Funktionen
+* 17.01.22 - Fertigstellung
 
